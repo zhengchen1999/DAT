@@ -1,0 +1,76 @@
+name: Update model download statistics
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/download-stats/**'
+      - '.github/workflows/model-downloads.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '18 0 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: model-downloads-${{ github.repository }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'zhengchen1999/DAT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          sparse-checkout: .github/download-stats
+
+      - name: Refresh counts and publish the statistics branch
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          dest="$(mktemp -d "$RUNNER_TEMP/model-downloads.XXXXXXXX")"
+          ref=refs/heads/download-stats
+          files=(DOWNLOADS.md downloads.svg counts.json)
+
+          if git ls-remote --exit-code --heads origin "$ref" >/dev/null; then
+            git fetch --no-tags --depth=1 origin "$ref"
+            git worktree add --detach "$dest" FETCH_HEAD
+          else
+            status=$?
+            # Status 2 means the remote answered but the ref does not exist.
+            if [[ "$status" != 2 ]]; then
+              exit "$status"
+            fi
+            git worktree add --orphan -b download-stats "$dest"
+          fi
+
+          extra="$(git -C "$dest" ls-files -- . ':(exclude)DOWNLOADS.md' ':(exclude)downloads.svg' ':(exclude)counts.json')"
+          if [[ -n "$extra" ]]; then
+            echo 'Unexpected tracked files on download-stats.' >&2
+            exit 1
+          fi
+          for file in "${files[@]}"; do
+            [[ ! -L "$dest/$file" ]]
+          done
+
+          python3 .github/download-stats/update.py "$dest"
+          for file in "${files[@]}"; do
+            [[ -f "$dest/$file" && -s "$dest/$file" && ! -L "$dest/$file" ]]
+          done
+          git -C "$dest" add -- "${files[@]}"
+          if git -C "$dest" diff --cached --quiet; then
+            echo 'No change to published statistics.'
+            exit 0
+          fi
+          git -C "$dest" -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -m 'Refresh model download statistics'
+          # Push from the checkout where actions/checkout configured credentials.
+          commit="$(git -C "$dest" rev-parse HEAD)"
+          git push origin "$commit:$ref"

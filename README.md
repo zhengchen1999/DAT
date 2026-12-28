@@ -5,7 +5,7 @@
 [[paper](https://openaccess.thecvf.com/content/ICCV2023/papers/Chen_Dual_Aggregation_Transformer_for_Image_Super-Resolution_ICCV_2023_paper.pdf)] [[arXiv](http://arxiv.org/abs/2308.03364)] [[supplementary material](https://github.com/zhengchen1999/DAT/releases)] [[visual results](https://drive.google.com/drive/folders/1ZMaZyCer44ZX6tdcDmjIrc_hSsKoMKg2?usp=drive_link)] [[pretrained models](https://drive.google.com/drive/folders/1iBdf_-LVZuz_PAbFtuxSKd_11RL1YKxM?usp=drive_link)]
 
 
-[![Model family downloads · 160,750](https://img.shields.io/badge/Model%20family%20downloads-160%2C750-087F76)](https://github.com/zhengchen1999/DAT#models "Download pretrained models")<br>
+[![Model family downloads](https://raw.githubusercontent.com/zhengchen1999/DAT/download-stats/downloads.svg)](https://github.com/zhengchen1999/DAT/blob/download-stats/DOWNLOADS.md "View download counts and sources")<br>
 [![Supplement downloads](https://img.shields.io/github/downloads/zhengchen1999/DAT/v1/DAT_supplementary.pdf?displayAssetName=false&label=Supplement%20downloads&color=3674A7)](https://github.com/zhengchen1999/DAT/releases/tag/v1)<br>
 [![Papers with Code · DAT+ · Set14 ×3 PSNR · #3 of 12](https://img.shields.io/badge/Papers%20with%20Code%20%C2%B7%20DAT%2B%20%C2%B7%20Set14%20%C3%973%20PSNR-%233%20of%2012-405D91)](https://paperswithcode.co/benchmark/set14-3x-upscaling)
 

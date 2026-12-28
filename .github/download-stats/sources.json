@@ -1,0 +1,685 @@
+{
+  "project": "DAT",
+  "baseline": "2026-12-28",
+  "pages": [
+    {
+      "url": "https://civitai.com/models/3082686?modelVersionId=3515679",
+      "model": "4xFaceUpSharpDAT",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 0
+      }
+    },
+    {
+      "url": "https://civitai.com/models/500993?modelVersionId=556884",
+      "model": "4xNomosUniDAT_bokeh_jpg v1.0",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 297
+      }
+    },
+    {
+      "url": "https://civitai.com/models/500993?modelVersionId=597799",
+      "model": "4xNomosUniDAT_bokeh_jpg v2.0",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 3695
+      }
+    },
+    {
+      "url": "https://github.com/Kim2091/Kim2091-Models/releases/tag/4x-DAT2_mssim_Pretrain",
+      "model": "4x-DAT2_mssim_Pretrain",
+      "kind": "Same architecture",
+      "weights": {
+        "172181303": "4x-DAT2_mssim_Pretrain.pth"
+      },
+      "initial": {
+        "172181303": 757
+      }
+    },
+    {
+      "url": "https://github.com/Kim2091/Kim2091-Models/releases/tag/4x-PBRify_UpscalerDAT2_V1",
+      "model": "4x-PBRify_UpscalerDAT2_V1",
+      "kind": "Same architecture",
+      "weights": {
+        "172188938": "4x-PBRify_UpscalerDAT2_V1.pth"
+      },
+      "initial": {
+        "172188938": 5774
+      }
+    },
+    {
+      "url": "https://github.com/Kim2091/Kim2091-Models/releases/tag/4x-PBRify_UpscalerV4",
+      "model": "4x-PBRify_UpscalerV4",
+      "kind": "Same architecture",
+      "weights": {
+        "256251943": "4x-PBRify_UpscalerV4.pth",
+        "256185729": "4x-PBRify_UpscalerV4.safetensors"
+      },
+      "initial": {
+        "256251943": 7244,
+        "256185729": 4248
+      }
+    },
+    {
+      "url": "https://github.com/Kiteretsu77/APISR/releases/tag/v0.3.0",
+      "model": "APISR DAT GAN v0.3.0",
+      "kind": "Same architecture",
+      "weights": {
+        "160012786": "4x_APISR_DAT_GAN_generator.pth"
+      },
+      "initial": {
+        "160012786": 5920
+      }
+    },
+    {
+      "url": "https://github.com/OpenModelDB/model-hub/releases/tag/dat",
+      "model": "DAT",
+      "kind": "Original weights",
+      "weights": {
+        "153008630": "4x-DAT_S.pth",
+        "153007058": "4x-DAT.pth",
+        "153006654": "3x-DAT_S.pth",
+        "153007697": "4x-DAT_2.pth",
+        "153004386": "2x-DAT_2.safetensors",
+        "153008364": "4x-DAT_light.pth",
+        "153008499": "4x-DAT_light.safetensors",
+        "153003303": "2x-DAT.safetensors",
+        "153004878": "2x-DAT_S.pth",
+        "153007389": "4x-DAT.safetensors",
+        "153007979": "4x-DAT_2.safetensors",
+        "153002784": "2x-DAT.pth",
+        "153003937": "2x-DAT_2.pth",
+        "153004632": "2x-DAT_light.pth",
+        "153005301": "3x-DAT.pth",
+        "153004688": "2x-DAT_light.safetensors",
+        "153008986": "4x-DAT_S.safetensors",
+        "153005109": "2x-DAT_S.safetensors",
+        "153005588": "3x-DAT.safetensors",
+        "153006186": "3x-DAT_2.safetensors",
+        "153006432": "3x-DAT_light.pth",
+        "153005882": "3x-DAT_2.pth",
+        "153006559": "3x-DAT_light.safetensors",
+        "153006873": "3x-DAT_S.safetensors"
+      },
+      "initial": {
+        "153008630": 2589,
+        "153007058": 2520,
+        "153006654": 2478,
+        "153007697": 2462,
+        "153004386": 21,
+        "153008364": 21,
+        "153008499": 17,
+        "153003303": 14,
+        "153004878": 12,
+        "153007389": 12,
+        "153007979": 12,
+        "153002784": 11,
+        "153003937": 11,
+        "153004632": 10,
+        "153005301": 9,
+        "153004688": 8,
+        "153008986": 7,
+        "153005109": 6,
+        "153005588": 5,
+        "153006186": 5,
+        "153006432": 5,
+        "153005882": 4,
+        "153006559": 4,
+        "153006873": 3
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/2xEvangelion_dat2",
+      "model": "2xEvangelion_dat2",
+      "kind": "Derived model",
+      "weights": {
+        "158519680": "2xEvangelion_dat2.pth",
+        "158517319": "2xEvangelion_dat2.safetensors",
+        "158521562": "2xEvangelion_dat2_fp32_op17_optim.onnx"
+      },
+      "initial": {
+        "158519680": 236,
+        "158517319": 93,
+        "158521562": 73
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xBHI_dat2_multiblurjpg",
+      "model": "4xBHI_dat2_multiblurjpg",
+      "kind": "Derived model",
+      "weights": {
+        "213708955": "4xBHI_dat2_multiblurjpg.safetensors",
+        "213314571": "4xBHI_dat2_multiblurjpg.pth",
+        "213314577": "4xBHI_dat2_multiblur.pth",
+        "213708974": "4xBHI_dat2_multiblur.safetensors"
+      },
+      "initial": {
+        "213708955": 663,
+        "213314571": 476,
+        "213314577": 325,
+        "213708974": 166
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xBHI_dat2_otf",
+      "model": "4xBHI_dat2_otf",
+      "kind": "Derived model",
+      "weights": {
+        "213316825": "4xBHI_dat2_otf.pth",
+        "213708552": "4xBHI_dat2_otf.safetensors"
+      },
+      "initial": {
+        "213316825": 409,
+        "213708552": 258
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xBHI_dat2_otf_nn",
+      "model": "4xBHI_dat2_otf_nn",
+      "kind": "Derived model",
+      "weights": {
+        "216176226": "4xBHI_dat2_otf_nn.pth",
+        "216177999": "4xBHI_dat2_otf_nn.safetensors",
+        "216178008": "4xBHI_dat2_otf_nn_fp32_opset17.onnx"
+      },
+      "initial": {
+        "216176226": 1474,
+        "216177999": 332,
+        "216178008": 247
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xBHI_dat2_real",
+      "model": "4xBHI_dat2_real",
+      "kind": "Derived model",
+      "weights": {
+        "213708141": "4xBHI_dat2_real.safetensors",
+        "213318485": "4xBHI_dat2_real.pth"
+      },
+      "initial": {
+        "213708141": 8179,
+        "213318485": 2247
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xFFHQDAT",
+      "model": "4xFFHQDAT",
+      "kind": "Derived model",
+      "weights": {
+        "163522125": "4xFFHQDAT.pth",
+        "163523578": "4xFFHQDAT.safetensors",
+        "163511811": "4xFFHQLDAT.pth",
+        "163518449": "4xFFHQLDAT.safetensors",
+        "163524108": "4xFFHQDAT_fp32_opset17.onnx",
+        "163519772": "4xFFHQLDAT_fp32_opset17.onnx"
+      },
+      "initial": {
+        "163522125": 1174,
+        "163523578": 417,
+        "163511811": 352,
+        "163518449": 165,
+        "163524108": 153,
+        "163519772": 108
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xFaceUpDAT_Series",
+      "model": "4xFaceUpDAT_Series",
+      "kind": "Derived model",
+      "weights": {
+        "162851614": "4xFaceUpDAT.pth",
+        "162851710": "4xFaceUpSharpDAT.pth",
+        "162851654": "4xFaceUpDAT.safetensors",
+        "162851737": "4xFaceUpSharpLDAT.pth",
+        "162851688": "4xFaceUpLDAT.pth",
+        "162851729": "4xFaceUpSharpDAT.safetensors",
+        "162851701": "4xFaceUpLDAT.safetensors",
+        "162851750": "4xFaceUpSharpLDAT.safetensors",
+        "164199394": "4xFaceUpDAT_fp32_opset17.onnx",
+        "164199414": "4xFaceUpSharpDAT_fp32_opset17.onnx",
+        "164199428": "4xFaceUpSharpLDAT_fp32_opset17.onnx",
+        "164199399": "4xFaceUpLDAT_fp32_opset17.onnx"
+      },
+      "initial": {
+        "162851614": 1011,
+        "162851710": 679,
+        "162851654": 671,
+        "162851737": 491,
+        "162851688": 473,
+        "162851729": 425,
+        "162851701": 297,
+        "162851750": 252,
+        "164199394": 236,
+        "164199414": 232,
+        "164199428": 163,
+        "164199399": 134
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xLSDIRDAT",
+      "model": "4xLSDIRDAT",
+      "kind": "Derived model",
+      "weights": {
+        "162846827": "4xLSDIRDAT.pth",
+        "162846859": "4xLSDIRDAT.safetensors",
+        "162850313": "4xLSDIRDAT_fp32_opset17.onnx"
+      },
+      "initial": {
+        "162846827": 467,
+        "162846859": 217,
+        "162850313": 113
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xLexicaDAT2_otf",
+      "model": "4xLexicaDAT2_otf",
+      "kind": "Derived model",
+      "weights": {
+        "162645598": "4xLexicaDAT2_otf.pth",
+        "162644189": "4xLexicaDAT2_otf.safetensors",
+        "162645628": "4xLexicaDAT2_otf_fp32_opset17.onnx"
+      },
+      "initial": {
+        "162645598": 386,
+        "162644189": 256,
+        "162645628": 108
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xNomos2_hq_dat2",
+      "model": "4xNomos2_hq_dat2",
+      "kind": "Derived model",
+      "weights": {
+        "189133087": "4xNomos2_hq_dat2.pth",
+        "189140755": "4xNomos2_hq_dat2_fp32.onnx",
+        "189298756": "4xNomos2_hq_dat2_150000.pth",
+        "189307257": "4xNomos2_hq_dat2_10000.pth"
+      },
+      "initial": {
+        "189133087": 21718,
+        "189140755": 3498,
+        "189298756": 1679,
+        "189307257": 476
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xNomos8kDAT",
+      "model": "4xNomos8kDAT",
+      "kind": "Derived model",
+      "weights": {
+        "163530250": "4xNomos8kDAT.pth",
+        "163530271": "4xNomos8kDAT.safetensors",
+        "163530770": "4xNomos8kDAT_fp32_opset17.onnx"
+      },
+      "initial": {
+        "163530250": 3772,
+        "163530271": 1264,
+        "163530770": 598
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xNomosUniDAT2_box",
+      "model": "4xNomosUniDAT2_box",
+      "kind": "Derived model",
+      "weights": {
+        "162846815": "4xNomosUniDAT2_box.pth",
+        "162846828": "4xNomosUniDAT2_box.safetensors",
+        "162849309": "4xNomosUniDAT2_box_fp32_opset17.onnx"
+      },
+      "initial": {
+        "162846815": 360,
+        "162846828": 237,
+        "162849309": 93
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xNomosUniDAT2_multijpg_ldl",
+      "model": "4xNomosUniDAT2_multijpg_ldl",
+      "kind": "Derived model",
+      "weights": {
+        "160054688": "4xNomosUniDAT2_multijpg_ldl.pth",
+        "160054724": "4xNomosUniDAT2_multijpg_ldl_sharp.pth",
+        "160054716": "4xNomosUniDAT2_multijpg_ldl.safetensors",
+        "160054738": "4xNomosUniDAT2_multijpg_ldl_sharp.safetensors",
+        "160058000": "4xNomosUniDAT2_multijpg_ldl_fp32_opset17.onnx"
+      },
+      "initial": {
+        "160054688": 364,
+        "160054724": 280,
+        "160054716": 265,
+        "160054738": 136,
+        "160058000": 116
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xNomosUniDAT_bokeh_jpg",
+      "model": "4xNomosUniDAT_bokeh_jpg",
+      "kind": "Derived model",
+      "weights": {
+        "162844703": "4xNomosUniDAT_bokeh_jpg.pth",
+        "162844687": "4xNomosUniDAT_bokeh_jpg.safetensors",
+        "162845804": "4xNomosUniDAT_bokeh_jpg_fp32_opset17.onnx"
+      },
+      "initial": {
+        "162844703": 451,
+        "162844687": 251,
+        "162845804": 105
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xNomosUniDAT_otf",
+      "model": "4xNomosUniDAT_otf",
+      "kind": "Derived model",
+      "weights": {
+        "162642156": "4xNomosUniDAT_otf.pth",
+        "162642142": "4xNomosUniDAT_otf.safetensors",
+        "162642171": "4xNomosUniDAT_otf_fp32_opset17.onnx"
+      },
+      "initial": {
+        "162642156": 841,
+        "162642142": 397,
+        "162642171": 139
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xRealWebPhoto_v4_dat2",
+      "model": "4xRealWebPhoto_v4_dat2",
+      "kind": "Derived model",
+      "weights": {
+        "160318389": "4xRealWebPhoto_v4_dat2.safetensors",
+        "165112531": "4xRealWebPhoto_v4_dat2.pth",
+        "164165183": "4xRealWebPhoto_v4_dat2_fp32_opset17.onnx"
+      },
+      "initial": {
+        "160318389": 26250,
+        "165112531": 20679,
+        "164165183": 3835
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xReal_SSDIR_DAT_GAN",
+      "model": "4xReal_SSDIR_DAT_GAN",
+      "kind": "Derived model",
+      "weights": {
+        "162846861": "4xReal_SSDIR_DAT_GAN.pth",
+        "162846901": "4xReal_SSDIR_DAT_GAN.safetensors",
+        "164182018": "4xReal_SSDIR_DAT_GAN_fp32_opset17.onnx"
+      },
+      "initial": {
+        "162846861": 284,
+        "162846901": 173,
+        "164182018": 86
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xSSDIRDAT",
+      "model": "4xSSDIRDAT",
+      "kind": "Derived model",
+      "weights": {
+        "162846856": "4xSSDIRDAT.pth",
+        "162846884": "4xSSDIRDAT.safetensors",
+        "164179195": "4xSSDIRDAT_fp32_opset17.onnx"
+      },
+      "initial": {
+        "162846856": 272,
+        "162846884": 108,
+        "164179195": 81
+      }
+    },
+    {
+      "url": "https://github.com/Phhofm/models/releases/tag/4xTextureDAT2_otf",
+      "model": "4xTextureDAT2_otf",
+      "kind": "Derived model",
+      "weights": {
+        "164427548": "4xTextureDAT2_otf.pth",
+        "164427556": "4xTextureDAT2_otf.safetensors",
+        "164429342": "4xTextureDAT2_otf_fp32_opset17.onnx"
+      },
+      "initial": {
+        "164427548": 1797,
+        "164427556": 1326,
+        "164429342": 596
+      }
+    },
+    {
+      "url": "https://github.com/the-database/traiNNer-redux/releases/tag/pretrained-models",
+      "model": "traiNNer-redux DAT",
+      "kind": "Same architecture",
+      "weights": {
+        "197566947": "2x_DF2K_Redux_DAT2_500k.safetensors",
+        "197566952": "4x_DF2K_Redux_DAT2_250k.safetensors",
+        "339170565": "2x_BHI_small_Redux_DAT_2_unshuffle_470k.safetensors"
+      },
+      "initial": {
+        "197566947": 108,
+        "197566952": 59,
+        "339170565": 48
+      }
+    },
+    {
+      "url": "https://huggingface.co/333i/4xBHI_dat2_real-coreml-ios",
+      "model": "4xBHI_dat2_real-coreml-ios",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 20
+      }
+    },
+    {
+      "url": "https://huggingface.co/local-vision-models/4xbhi-dat2-real-coreml",
+      "model": "4xbhi-dat2-real-coreml",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 17
+      }
+    },
+    {
+      "url": "https://huggingface.co/local-vision-models/4xfaceupsharpldat-coreml",
+      "model": "4xfaceupsharpldat-coreml",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 17
+      }
+    },
+    {
+      "url": "https://huggingface.co/local-vision-models/4xnomos2-hq-dat2-coreml",
+      "model": "4xnomos2-hq-dat2-coreml",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 18
+      }
+    },
+    {
+      "url": "https://huggingface.co/local-vision-models/4xrealwebphoto-v4-dat2-coreml",
+      "model": "4xrealwebphoto-v4-dat2-coreml",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 17
+      }
+    },
+    {
+      "url": "https://huggingface.co/maxexcloo/4x-nomos2-hq-dat2-radiance",
+      "model": "4x-nomos2-hq-dat2-radiance",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 79
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/aa599659673/4xFFHQDAT.onnx",
+      "model": "4xFFHQDAT.onnx",
+      "kind": "Same architecture",
+      "initial": {
+        "downloads": 7
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/2xEvangelion_dat2_fp32_op17_optim",
+      "model": "2xEvangelion_dat2_fp32_op17_optim",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 288
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xFFHQDAT_fp32_opset17",
+      "model": "4xFFHQDAT_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 288
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xFFHQLDAT_fp32_opset17",
+      "model": "4xFFHQLDAT_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 280
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xFaceUpDAT_fp32_opset17",
+      "model": "4xFaceUpDAT_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 282
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xFaceUpLDAT_fp32_opset17",
+      "model": "4xFaceUpLDAT_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 281
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xFaceUpSharpDAT_fp32_opset17",
+      "model": "4xFaceUpSharpDAT_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 283
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xFaceUpSharpLDAT_fp32_opset17",
+      "model": "4xFaceUpSharpLDAT_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 280
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xLSDIRDAT_fp32_opset17",
+      "model": "4xLSDIRDAT_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 280
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xLexicaDAT2_otf_fp32_opset17",
+      "model": "4xLexicaDAT2_otf_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 285
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xNomos2_hq_dat2_fp32",
+      "model": "4xNomos2_hq_dat2_fp32",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 280
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xNomos8kDAT_fp32_opset17",
+      "model": "4xNomos8kDAT_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 283
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xNomosUniDAT2_box_fp32_opset17",
+      "model": "4xNomosUniDAT2_box_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 280
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xNomosUniDAT2_multijpg_ldl_fp32_opset17",
+      "model": "4xNomosUniDAT2_multijpg_ldl_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 282
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xNomosUniDAT_bokeh_jpg_fp32_opset17",
+      "model": "4xNomosUniDAT_bokeh_jpg_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 278
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xNomosUniDAT_otf_fp32_opset17",
+      "model": "4xNomosUniDAT_otf_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 276
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xRealWebPhoto_v4_dat2_fp32_opset17",
+      "model": "4xRealWebPhoto_v4_dat2_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 280
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xReal_SSDIR_DAT_GAN_fp32_opset17",
+      "model": "4xReal_SSDIR_DAT_GAN_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 282
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xSSDIRDAT_fp32_opset17",
+      "model": "4xSSDIRDAT_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 279
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/nesaorg/4xTextureDAT2_otf_fp32_opset17",
+      "model": "4xTextureDAT2_otf_fp32_opset17",
+      "kind": "Derived model",
+      "initial": {
+        "downloads": 283
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/silveroxides/DAT_upscale_models",
+      "model": "DAT_upscale_models",
+      "kind": "Original weights",
+      "initial": {
+        "downloads": 367
+      }
+    },
+    {
+      "url": "https://modelscope.cn/models/talentstone/esrgan_4x-PBRify_UpscalerDAT2",
+      "model": "esrgan_4x-PBRify_UpscalerDAT2",
+      "kind": "Same architecture",
+      "initial": {
+        "downloads": 4
+      }
+    }
+  ]
+}
