@@ -4,9 +4,18 @@
 
 [[paper](https://openaccess.thecvf.com/content/ICCV2023/papers/Chen_Dual_Aggregation_Transformer_for_Image_Super-Resolution_ICCV_2023_paper.pdf)] [[arXiv](http://arxiv.org/abs/2308.03364)] [[supplementary material](https://github.com/zhengchen1999/DAT/releases)] [[visual results](https://drive.google.com/drive/folders/1ZMaZyCer44ZX6tdcDmjIrc_hSsKoMKg2?usp=drive_link)] [[pretrained models](https://drive.google.com/drive/folders/1iBdf_-LVZuz_PAbFtuxSKd_11RL1YKxM?usp=drive_link)]
 
+
+![Model family downloads · 160,750](https://img.shields.io/badge/Model%20family%20downloads-160%2C750-087F76)<br>
+[![Supplement downloads](https://img.shields.io/github/downloads/zhengchen1999/DAT/v1/DAT_supplementary.pdf?displayAssetName=false&label=Supplement%20downloads&color=3674A7)](https://github.com/zhengchen1999/DAT/releases/tag/v1)<br>
+[![Papers with Code · DAT+ · Set14 ×3 PSNR · #3 of 12](https://img.shields.io/badge/Papers%20with%20Code%20%C2%B7%20DAT%2B%20%C2%B7%20Set14%20%C3%973%20PSNR-%233%20of%2012-405D91)](https://paperswithcode.co/benchmark/set14-3x-upscaling)
+
 #### 🔥🔥🔥 News
 
+- **2026-02-27:** [Image Toolbox](https://github.com/T8RIN/ImageToolbox/releases/tag/3.7.0) adds support for DAT-2 (×2, ×3 and ×4) on Android. 🎉🎉🎉
+- **2024-03-02:** [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.8.0) adds DAT support in v1.8.0. 🚀🚀🚀
+- **2024-02-05:** [Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) supports [DAT](https://github.com/lllyasviel/stable-diffusion-webui-forge/blob/f11456e2d38d6b7f8432cd6952fb2f10fc2081b3/modules/dat_model.py#L61-L80) for ×2, ×3 and ×4 image super-resolution. 🚀🚀🚀
 - **2023-09-17:** The [chaiNNer](https://github.com/chaiNNer-org/chaiNNer) and the [neosr](https://github.com/muslll/neosr) add DAT support. Additional trained DAT models are available in [OpenMMLab](https://openmodeldb.info/?sort=date-desc&t=arch%3Adat) ([#11](https://github.com/zhengchen1999/DAT/issues/11)). Thank [Phhofm](https://github.com/Phhofm)!
+- **2023-09-03:** [ComfyUI](https://github.com/Comfy-Org/ComfyUI/commit/766c7b3815c0203d98200772fd7fe1b908cfaa0c) adds DAT support for image upscaling. 🎉🎉🎉
 - **2023-07-16:** This repo is released.
 - **2023-07-14:** DAT is accepted at ICCV 2023. 🎉🎉🎉
 
