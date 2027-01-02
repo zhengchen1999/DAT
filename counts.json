@@ -2,50 +2,50 @@
   "project": "DAT",
   "pages": {
     "https://civitai.com/models/3082686?modelVersionId=3515679": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 0
       }
     },
     "https://civitai.com/models/500993?modelVersionId=556884": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 297
       }
     },
     "https://civitai.com/models/500993?modelVersionId=597799": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "downloads": 3701
+        "downloads": 3703
       }
     },
     "https://github.com/Kim2091/Kim2091-Models/releases/tag/4x-DAT2_mssim_Pretrain": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "172181303": 774
+        "172181303": 778
       }
     },
     "https://github.com/Kim2091/Kim2091-Models/releases/tag/4x-PBRify_UpscalerDAT2_V1": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "172188938": 5838
+        "172188938": 5849
       }
     },
     "https://github.com/Kim2091/Kim2091-Models/releases/tag/4x-PBRify_UpscalerV4": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "256251943": 7503,
-        "256185729": 4894
+        "256251943": 7610,
+        "256185729": 5058
       }
     },
     "https://github.com/Kiteretsu77/APISR/releases/tag/v0.3.0": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "160012786": 6056
+        "160012786": 6079
       }
     },
     "https://github.com/OpenModelDB/model-hub/releases/tag/dat": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "153008630": 2590,
         "153007058": 2520,
@@ -74,7 +74,7 @@
       }
     },
     "https://github.com/Phhofm/models/releases/tag/2xEvangelion_dat2": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "158519680": 237,
         "158517319": 93,
@@ -82,141 +82,141 @@
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xBHI_dat2_multiblurjpg": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "213708955": 728,
-        "213314571": 510,
-        "213314577": 326,
-        "213708974": 173
+        "213708955": 739,
+        "213314571": 519,
+        "213314577": 327,
+        "213708974": 176
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xBHI_dat2_otf": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "213316825": 419,
-        "213708552": 270
+        "213316825": 421,
+        "213708552": 271
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xBHI_dat2_otf_nn": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "216176226": 1482,
-        "216177999": 352,
-        "216178008": 269
+        "216176226": 1483,
+        "216177999": 354,
+        "216178008": 277
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xBHI_dat2_real": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "213708141": 9215,
-        "213318485": 2578
+        "213708141": 9450,
+        "213318485": 2646
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xFFHQDAT": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "163522125": 1247,
-        "163523578": 456,
+        "163522125": 1277,
+        "163523578": 468,
         "163511811": 352,
         "163518449": 165,
-        "163524108": 163,
+        "163524108": 166,
         "163519772": 109
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xFaceUpDAT_Series": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "162851614": 1030,
-        "162851710": 698,
-        "162851654": 699,
-        "162851737": 499,
-        "162851688": 479,
-        "162851729": 435,
-        "162851701": 299,
-        "162851750": 253,
-        "164199394": 244,
-        "164199414": 237,
+        "162851614": 1043,
+        "162851710": 711,
+        "162851654": 710,
+        "162851737": 504,
+        "162851688": 484,
+        "162851729": 438,
+        "162851701": 303,
+        "162851750": 255,
+        "164199394": 246,
+        "164199414": 239,
         "164199428": 164,
         "164199399": 135
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xLSDIRDAT": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "162846827": 513,
-        "162846859": 235,
+        "162846827": 520,
+        "162846859": 239,
         "162850313": 119
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xLexicaDAT2_otf": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "162645598": 391,
-        "162644189": 263,
+        "162645598": 393,
+        "162644189": 265,
         "162645628": 113
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xNomos2_hq_dat2": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "189133087": 22537,
-        "189140755": 3641,
+        "189133087": 22721,
+        "189140755": 3693,
         "189298756": 1680,
-        "189307257": 477
+        "189307257": 478
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xNomos8kDAT": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "163530250": 4027,
-        "163530271": 1331,
-        "163530770": 615
+        "163530250": 4078,
+        "163530271": 1352,
+        "163530770": 641
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xNomosUniDAT2_box": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "162846815": 372,
-        "162846828": 244,
-        "162849309": 101
+        "162846828": 249,
+        "162849309": 103
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xNomosUniDAT2_multijpg_ldl": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "160054688": 381,
+        "160054688": 382,
         "160054724": 282,
-        "160054716": 281,
+        "160054716": 284,
         "160054738": 137,
         "160058000": 122
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xNomosUniDAT_bokeh_jpg": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "162844703": 470,
-        "162844687": 274,
-        "162845804": 116
+        "162844703": 475,
+        "162844687": 278,
+        "162845804": 118
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xNomosUniDAT_otf": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "162642156": 892,
-        "162642142": 420,
+        "162642156": 904,
+        "162642142": 427,
         "162642171": 142
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xRealWebPhoto_v4_dat2": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "160318389": 27158,
-        "165112531": 22001,
-        "164165183": 4094
+        "160318389": 27375,
+        "165112531": 22315,
+        "164165183": 4160
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xReal_SSDIR_DAT_GAN": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "162846861": 286,
         "162846901": 174,
@@ -224,7 +224,7 @@
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xSSDIRDAT": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "162846856": 275,
         "162846884": 109,
@@ -232,15 +232,15 @@
       }
     },
     "https://github.com/Phhofm/models/releases/tag/4xTextureDAT2_otf": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "164427548": 1849,
-        "164427556": 1387,
-        "164429342": 618
+        "164427548": 1855,
+        "164427556": 1405,
+        "164429342": 622
       }
     },
     "https://github.com/the-database/traiNNer-redux/releases/tag/pretrained-models": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "197566947": 112,
         "197566952": 59,
@@ -248,169 +248,169 @@
       }
     },
     "https://huggingface.co/333i/4xBHI_dat2_real-coreml-ios": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 23
       }
     },
     "https://huggingface.co/local-vision-models/4xbhi-dat2-real-coreml": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 17
       }
     },
     "https://huggingface.co/local-vision-models/4xfaceupsharpldat-coreml": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 17
       }
     },
     "https://huggingface.co/local-vision-models/4xnomos2-hq-dat2-coreml": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
-        "downloads": 21
+        "downloads": 23
       }
     },
     "https://huggingface.co/local-vision-models/4xrealwebphoto-v4-dat2-coreml": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 18
       }
     },
     "https://huggingface.co/maxexcloo/4x-nomos2-hq-dat2-radiance": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 82
       }
     },
     "https://modelscope.cn/models/aa599659673/4xFFHQDAT.onnx": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 7
       }
     },
     "https://modelscope.cn/models/nesaorg/2xEvangelion_dat2_fp32_op17_optim": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 289
       }
     },
     "https://modelscope.cn/models/nesaorg/4xFFHQDAT_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 289
       }
     },
     "https://modelscope.cn/models/nesaorg/4xFFHQLDAT_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 281
       }
     },
     "https://modelscope.cn/models/nesaorg/4xFaceUpDAT_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 283
       }
     },
     "https://modelscope.cn/models/nesaorg/4xFaceUpLDAT_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 282
       }
     },
     "https://modelscope.cn/models/nesaorg/4xFaceUpSharpDAT_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 284
       }
     },
     "https://modelscope.cn/models/nesaorg/4xFaceUpSharpLDAT_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 281
       }
     },
     "https://modelscope.cn/models/nesaorg/4xLSDIRDAT_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 281
       }
     },
     "https://modelscope.cn/models/nesaorg/4xLexicaDAT2_otf_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 286
       }
     },
     "https://modelscope.cn/models/nesaorg/4xNomos2_hq_dat2_fp32": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 281
       }
     },
     "https://modelscope.cn/models/nesaorg/4xNomos8kDAT_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 284
       }
     },
     "https://modelscope.cn/models/nesaorg/4xNomosUniDAT2_box_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 281
       }
     },
     "https://modelscope.cn/models/nesaorg/4xNomosUniDAT2_multijpg_ldl_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 283
       }
     },
     "https://modelscope.cn/models/nesaorg/4xNomosUniDAT_bokeh_jpg_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 279
       }
     },
     "https://modelscope.cn/models/nesaorg/4xNomosUniDAT_otf_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 277
       }
     },
     "https://modelscope.cn/models/nesaorg/4xRealWebPhoto_v4_dat2_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 281
       }
     },
     "https://modelscope.cn/models/nesaorg/4xReal_SSDIR_DAT_GAN_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 283
       }
     },
     "https://modelscope.cn/models/nesaorg/4xSSDIRDAT_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 280
       }
     },
     "https://modelscope.cn/models/nesaorg/4xTextureDAT2_otf_fp32_opset17": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 284
       }
     },
     "https://modelscope.cn/models/silveroxides/DAT_upscale_models": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 368
       }
     },
     "https://modelscope.cn/models/talentstone/esrgan_4x-PBRify_UpscalerDAT2": {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "counts": {
         "downloads": 4
       }
